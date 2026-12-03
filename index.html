@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sijariya Sons — Bazaari Kirana &amp; Digital Rashan Parchi | Gadarwara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/store.css" />
+</head>
+<body>
+  <!-- Mercantile Top Strip -->
+  <div class="bazaar-ribbon">
+    <div class="container ribbon-flex">
+      <div class="ribbon-info">
+        <span class="stamp-dot"></span>
+        <span>Jawahar Ganj, Purani Galla Mandi, Gadarwara (M.P.) • Open Daily: 10:00 AM – 10:00 PM</span>
+      </div>
+      <div class="ribbon-actions">
+        <a href="tel:+918839424190">Call: +91 88394 24190</a>
+        <span class="sep">|</span>
+        <a href="admin.html" class="counter-link">Counter Staff Desk &amp; Logs &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-nav">
+    <div class="container nav-flex">
+      <a href="index.html" class="brand-lockup">
+        <div class="mercantile-seal">
+          <span>SS</span>
+        </div>
+        <div>
+          <strong class="brand-title">Sijariya Sons</strong>
+          <small class="brand-sub">Purani Galla Mandi • Family Kirana Merchant</small>
+        </div>
+      </a>
+
+      <nav class="nav-menu">
+        <a href="#aisles">Store Aisles</a>
+        <a href="#parchi-shop">Build Rashan Parchi</a>
+        <a href="#heritage">Our Counter</a>
+        <a href="#faq">Store FAQs</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <button class="btn-parchi-pill" onclick="scrollToParchi()">
+          <span>Parchi Slip</span>
+          <strong id="navParchiCount">0</strong>
+        </button>
+        <button class="btn-wa-indigo" onclick="toggleChatDrawer(true)">
+          <span class="wa-indicator"></span>
+          <span>WhatsApp Assistant</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Asymmetric Bazaar Hero -->
+  <section class="bazaar-hero">
+    <div class="container hero-layout">
+      <div class="hero-editorial">
+        <div class="merchant-stamp">
+          <span>EST. GADARWARA • FSSAI #11414290000089</span>
+        </div>
+        <h1>Hand-weighed staples &amp; monthly <em>rashan</em>, sent on WhatsApp.</h1>
+        <p class="hero-desc">
+          Build your Digital Rashan Parchi right here or message our WhatsApp Business Assistant. We check stock, confirm your exact bill personally at our Jawahar Ganj counter, and pack it for doorstep Gadarwara delivery or quick pickup.
+        </p>
+
+        <div class="hero-buttons">
+          <button class="btn-terracotta" onclick="toggleChatDrawer(true)">
+            Open WhatsApp Assistant &rarr;
+          </button>
+          <a href="#parchi-shop" class="btn-sandstone">
+            Build Your Rashan Parchi
+          </a>
+        </div>
+
+        <div class="bazaar-pillars">
+          <div class="pillar">
+            <span class="pillar-num">01</span>
+            <div>
+              <strong>Same-Day Ward Delivery</strong>
+              <p>Free across Jawahar Ganj, Rajiv Ward &amp; Station Road above ₹500</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">02</span>
+            <div>
+              <strong>Galla Mandi Purity</strong>
+              <p>Freshly milled MP Sharbati wheat, unpolished dals &amp; whole spices</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <span class="pillar-num">03</span>
+            <div>
+              <strong>Human Counter Verification</strong>
+              <p>No automated guesswork—our family staff confirms weight &amp; UPI bill</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual-stack">
+        <div class="photo-arch-card">
+          <img src="images/s1.jpg" alt="Sijariya Sons Kirana Store Counter in Jawahar Ganj, Gadarwara" />
+          <div class="arch-caption">
+            <div>
+              <span class="caption-tag">LIVE COUNTER DESK</span>
+              <strong>Jawahar Ganj, Gadarwara</strong>
+            </div>
+            <button onclick="sendQuickPrompt('Store timings?')">Check Timings &rarr;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Visual Mercantile Aisles -->
+  <section id="aisles" class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow-terracotta">Store Departments</span>
+          <h2>Explore Our Kirana Aisles</h2>
+        </div>
+        <p class="header-sub">Select any department to filter items for your Digital Rashan Parchi.</p>
+      </div>
+
+      <div class="bazaar-aisles">
+        <article class="bazaar-tile" onclick="filterCatalog('Grains & Pulses')">
+          <img src="images/g&p.jpg" alt="Grains and Pulses" />
+          <div class="tile-body">
+            <h3>Grains &amp; Pulses</h3>
+            <p>MP Sharbati Atta, Toor Dal, Basmati Rice</p>
+          </div>
+        </article>
+        <article class="bazaar-tile" onclick="filterCatalog('Spices & Oils')">
+          <img src="images/sandm.jpg" alt="Spices and Masalas" />
+          <div class="tile-body">
+            <h3>Whole &amp; Ground Spices</h3>
+            <p>Haldi, Kashmiri Mirch, Garam Masala</p>
+          </div>
+        </article>
+        <article class="bazaar-tile" onclick="filterCatalog('Spices & Oils')">
+          <img src="images/o&g.jpg" alt="Oils and Pure Ghee" />
+          <div class="tile-body">
+            <h3>Oils &amp; Desi Ghee</h3>
+            <p>Kachi Ghani Mustard Oil &amp; Cow Ghee</p>
+          </div>
+        </article>
+        <article class="bazaar-tile" onclick="filterCatalog('Tea, Dairy & Snacks')">
+          <img src="images/s&b.jpg" alt="Tea and Snacks" />
+          <div class="tile-body">
+            <h3>Tea, Biscuits &amp; Namkeen</h3>
+            <p>Assam CTC Chai, Parle, Haldiram’s</p>
+          </div>
+        </article>
+        <article class="bazaar-tile" onclick="filterCatalog('Home & Personal Care')">
+          <img src="images/pc.jpg" alt="Home and Personal Care" />
+          <div class="tile-body">
+            <h3>Home &amp; Personal Care</h3>
+            <p>Detergents, Soaps &amp; Cleaning Supplies</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Catalog + Tactile Digital Rashan Parchi Slip -->
+  <section id="parchi-shop" class="section section-sandstone">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow-terracotta">Interactive Order Pad</span>
+          <h2>Tap Items to Fill Your Digital Rashan Parchi</h2>
+        </div>
+        <div class="category-bar" id="categoryTabs">
+          <button class="cat-chip active" data-cat="ALL">All Staples</button>
+          <button class="cat-chip" data-cat="Grains & Pulses">Grains &amp; Pulses</button>
+          <button class="cat-chip" data-cat="Spices & Oils">Spices &amp; Oils</button>
+          <button class="cat-chip" data-cat="Tea, Dairy & Snacks">Tea &amp; Snacks</button>
+          <button class="cat-chip" data-cat="Home & Personal Care">Home &amp; Care</button>
+        </div>
+      </div>
+
+      <div class="parchi-workspace">
+        <!-- Left: Product Cards -->
+        <div class="catalog-cards" id="productGrid"></div>
+
+        <!-- Right: Tactile Paper Rashan Parchi Receipt -->
+        <aside class="parchi-pad" id="parchiPad">
+          <div class="parchi-serrated-top"></div>
+          <div class="parchi-inner">
+            <div class="parchi-head">
+              <div>
+                <span class="parchi-kicker">SIJARIYA SONS • GADARWARA</span>
+                <h3>Digital Rashan Parchi</h3>
+              </div>
+              <span class="parchi-no" id="parchiSlipNo">SLIP #208</span>
+            </div>
+
+            <div class="parchi-meta-row">
+              <span>Jawahar Ganj Counter</span>
+              <span id="parchiDate">Today</span>
+            </div>
+
+            <div class="parchi-items" id="parchiItemsList">
+              <div class="parchi-empty">
+                <p>Your parchi is blank.</p>
+                <small>Tap <strong>“+ Add to Parchi”</strong> on any staple on the left to build your list, or type directly in the WhatsApp Assistant.</small>
+              </div>
+            </div>
+
+            <div class="parchi-summary" id="parchiSummary" style="display:none;">
+              <div class="sum-row">
+                <span>Estimated Total</span>
+                <strong id="parchiTotal">₹0</strong>
+              </div>
+              <small class="sum-note">*Final weight &amp; bill confirmed by counter staff before payment.</small>
+            </div>
+
+            <div class="parchi-actions">
+              <button class="btn-terracotta full" onclick="sendParchiToWhatsApp()">
+                Send Parchi to WhatsApp Assistant &rarr;
+              </button>
+              <button class="btn-clear-parchi" onclick="clearParchi()">Clear Slip</button>
+            </div>
+          </div>
+          <div class="parchi-serrated-bottom"></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Family Heritage & FSSAI Certification -->
+  <section id="heritage" class="section">
+    <div class="container heritage-grid">
+      <div class="heritage-media">
+        <img src="images/s3.jpg" alt="Inside Sijariya Sons Kirana Store" class="heritage-photo" />
+        <div class="license-strip" onclick="openLicenseModal()">
+          <img src="images/c1.jpg" alt="FSSAI License" />
+          <div>
+            <span class="lic-badge">VERIFIED FSSAI STATE LICENSE</span>
+            <h4>Reg. No: 11414290000089</h4>
+            <p>Issued to Sanjiv Sijariya, Sijariya Sons • Click to inspect certificate &rarr;</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="heritage-copy">
+        <span class="eyebrow-terracotta">Purani Galla Mandi • Gadarwara</span>
+        <h2>Run by Family, Backed by Personal Accountability</h2>
+        <p class="heritage-lead">
+          For years, families across Gadarwara have trusted our counter for honest weighing, clean grains, and fair everyday rates. Our WhatsApp assistant simply extends that same counter service to your phone.
+        </p>
+
+        <div class="people-cards">
+          <div class="person-row">
+            <span class="person-init">SS</span>
+            <div>
+              <h4>Mr. Sanjeev Sijariya — Proprietor</h4>
+              <p>Oversees wholesale grain sourcing and daily quality inspection.</p>
+            </div>
+          </div>
+          <div class="person-row">
+            <span class="person-init">PS</span>
+            <div>
+              <h4>Mrs. Preeti Sijariya — Co-Manager</h4>
+              <p>Manages customer billing, attentive service, and rush-hour packing.</p>
+            </div>
+          </div>
+          <div class="person-row">
+            <span class="person-init">DS</span>
+            <div>
+              <h4>Divyansh Sijariya — Counter &amp; WhatsApp Desk</h4>
+              <p>Handles digital WhatsApp orders, pickup slots, and local deliveries.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Approved Store FAQs -->
+  <section id="faq" class="section section-indigo">
+    <div class="container faq-grid">
+      <div class="faq-intro">
+        <span class="eyebrow-brass">Store Knowledge Base</span>
+        <h2>Approved Answers for Instant WhatsApp Replies</h2>
+        <p>
+          Every reply from our WhatsApp assistant comes from these verified store policies—never invented prices or unapproved promises.
+        </p>
+        <div class="staff-callout">
+          <h4>Need bulk function or wedding rashan?</h4>
+          <p>Type <strong>STAFF</strong> or click below to pause automated replies and hand the chat directly to our counter team.</p>
+          <button class="btn-brass" onclick="sendQuickPrompt('Talk to staff')">Trigger Human Handoff &rarr;</button>
+        </div>
+      </div>
+      <div class="faq-stack" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bazaar-footer">
+    <div class="container footer-flex">
+      <div>
+        <strong>Sijariya Sons — Kirana &amp; Provision Store</strong>
+        <p>Jawahar Ganj, Purani Galla Mandi, Rajiv Ward, Gadarwara, M.P. 487551</p>
+      </div>
+      <div class="footer-meta">
+        <span>Phone: +91 88394 24190</span>
+        <span>•</span>
+        <span>WhatsApp: +91 97537 37399</span>
+        <span>•</span>
+        <a href="admin.html">Open Counter Staff Desk</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FSSAI License Modal -->
+  <div class="modal-overlay" id="licenseModal" onclick="closeLicenseModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <div class="modal-bar">
+        <h4>FSSAI State License — Sijariya Sons (#11414290000089)</h4>
+        <button onclick="closeLicenseModal()">&times;</button>
+      </div>
+      <img src="images/c1.jpg" alt="FSSAI Certificate Full View" />
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Assistant Launcher & Drawer -->
+  <button class="wa-float-pill" onclick="toggleChatDrawer(true)" aria-label="Open WhatsApp Assistant">
+    <span class="wa-pulse"></span>
+    <span>WhatsApp Assistant</span>
+  </button>
+
+  <aside class="wa-drawer" id="chatDrawer" aria-hidden="true">
+    <div class="wa-head">
+      <div class="wa-id">
+        <div class="wa-seal">SS</div>
+        <div>
+          <h4>Sijariya Sons Assistant</h4>
+          <span id="botStatusText">Online • Jawahar Ganj Desk</span>
+        </div>
+      </div>
+      <div class="wa-head-btns">
+        <button title="Reset Chat" onclick="resetSimulator()">&#8635;</button>
+        <button title="Close" onclick="toggleChatDrawer(false)">&times;</button>
+      </div>
+    </div>
+
+    <div class="wa-sim-bar">
+      <label for="simPhone">Customer:</label>
+      <input type="text" id="simPhone" value="+91 98260 44120" />
+      <span class="stage-badge" id="sessionStageBadge">MENU</span>
+    </div>
+
+    <div class="wa-feed" id="chatMessages"></div>
+
+    <div class="wa-suggestions" id="quickReplies">
+      <button onclick="sendQuickPrompt('Store timings?')">🕒 Timings</button>
+      <button onclick="sendQuickPrompt('Do you deliver in Gadarwara?')">🚚 Delivery</button>
+      <button onclick="sendQuickPrompt('I want to place an order')">📝 Place Order</button>
+      <button onclick="sendQuickPrompt('Book counter pickup slot')">🛍️ Pickup Slot</button>
+      <button onclick="sendQuickPrompt('Talk to staff')">👤 Human Staff</button>
+    </div>
+
+    <form class="wa-form" onsubmit="handleChatSubmit(event)">
+      <input type="text" id="chatInput" placeholder="Ask a question, send items, or STOP..." autocomplete="off" required />
+      <button type="submit">Send</button>
+    </form>
+  </aside>
+
+  <script src="js/store.js"></script>
+</body>
+</html>

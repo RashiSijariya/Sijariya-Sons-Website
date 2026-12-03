@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Counter Staff Desk — Sijariya Sons WhatsApp Inbox &amp; Logs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/store.css" />
+</head>
+<body>
+  <div class="bazaar-ribbon">
+    <div class="container ribbon-flex">
+      <span>Sijariya Sons Counter Desk • Jawahar Ganj, Gadarwara</span>
+      <a href="index.html" class="counter-link">&larr; Return to Storefront</a>
+    </div>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-flex">
+      <a href="index.html" class="brand-lockup">
+        <div class="mercantile-seal"><span>SS</span></div>
+        <div>
+          <strong class="brand-title">Counter Staff Desk</strong>
+          <small class="brand-sub">Human Order Confirmations, Handoffs &amp; Audit Trail</small>
+        </div>
+      </a>
+      <button class="btn-terracotta" onclick="refreshAdminData()">Refresh Inbox</button>
+    </div>
+  </header>
+
+  <main class="container admin-shell">
+    <div class="admin-kpis">
+      <div class="kpi-box"><span>Awaiting Confirmation</span><strong id="kpiPending">0</strong></div>
+      <div class="kpi-box"><span>Human Handoffs</span><strong id="kpiHandoffs">0</strong></div>
+      <div class="kpi-box"><span>Logged Messages</span><strong id="kpiLogs">0</strong></div>
+      <div class="kpi-box"><span>Opted-Out Numbers</span><strong id="kpiOptOut">0</strong></div>
+    </div>
+
+    <div class="admin-columns">
+      <section class="admin-panel">
+        <div class="admin-panel-head">
+          <h2>Captured Parchis &amp; Pickup Bookings</h2>
+          <span class="merchant-stamp" style="margin:0;">HUMAN CONFIRMATION</span>
+        </div>
+        <div id="requestsContainer" class="admin-stack"></div>
+      </section>
+
+      <section class="admin-panel">
+        <div class="admin-panel-head">
+          <h2>Conversation Audit Log &amp; Handoffs</h2>
+          <small>Live session records</small>
+        </div>
+        <div id="logsContainer" class="admin-stack"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+package org.ss.sijariyasons.controller;
+import org.ss.sijariyasons.model.Product; import org.ss.sijariyasons.repository.ProductRepository; import jakarta.validation.Valid; import org.springframework.http.HttpStatus; import org.springframework.web.bind.annotation.*; import org.springframework.web.server.ResponseStatusException; import java.util.*;
+@RestController @RequestMapping("/api") public class ProductController { private final ProductRepository repo; public ProductController(ProductRepository r){repo=r;}
+ @GetMapping("/products") public List<Product> all(@RequestParam(required=false) String q,@RequestParam(required=false) String category){if(q!=null&&!q.isBlank())return repo.findByNameContainingIgnoreCaseAndActiveTrue(q); if(category!=null&&!category.isBlank())return repo.findByActiveTrueAndCategoryIgnoreCaseOrderByNameAsc(category);return repo.findByActiveTrueOrderByNameAsc();}
+ @GetMapping("/categories") public List<String> categories(){return repo.findByActiveTrueOrderByNameAsc().stream().map(Product::getCategory).distinct().sorted().toList();}
+ @PostMapping("/products") @ResponseStatus(HttpStatus.CREATED) public Product create(@Valid @RequestBody Product p){p.setId(null);return repo.save(p);}
+ @PutMapping("/products/{id}") public Product update(@PathVariable Long id,@Valid @RequestBody Product p){Product x=repo.findById(id).orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND,"Product not found"));x.setName(p.getName());x.setDescription(p.getDescription());x.setPrice(p.getPrice());x.setImageUrl(p.getImageUrl());x.setCategory(p.getCategory());x.setStock(p.getStock());x.setActive(p.isActive());return repo.save(x);}
+ @DeleteMapping("/products/{id}") @ResponseStatus(HttpStatus.NO_CONTENT) public void delete(@PathVariable Long id){Product p=repo.findById(id).orElseThrow(()->new ResponseStatusException(HttpStatus.NOT_FOUND,"Product not found"));p.setActive(false);repo.save(p);}
+ @GetMapping("/admin/products") public List<Product> adminProducts(){return repo.findAll();}
+}
